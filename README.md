@@ -17,11 +17,11 @@ The guide is the pack's full reference. Look things up mid-game by game system: 
 | All 13 of our mods in one zip | [Rimtales-our-mods.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/mods/Rimtales-our-mods.zip) |
 | One zip per mod | [mods folder](mods) |
 | RimSort mod list (whole pack, in load order) | [Rimtales-0.4.0-RimSort.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/rimsort/Rimtales-0.4.0-RimSort.zip) |
-| Workshop mods (Steam collection) | Coming soon |
+| Every Workshop mod (Steam collection) | [Rimtales on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3857816686): press **Subscribe to all** |
 
 ## 🛠️ Install
 
-1. **Get the Workshop mods.** Subscribe to the Steam collection (coming soon). Until then, the Field Guide's *Install & load order* page links every Workshop mod.
+1. **Get the Workshop mods.** Open the [Rimtales Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3857816686) and press **Subscribe to all**.
 2. **Get our mods.** Download `Rimtales-our-mods.zip` and unzip it into `RimWorld/Mods`. Each mod gets its own folder.
 3. **Load the list.** Install [RimSort](https://github.com/RimSort/RimSort/releases/latest), then unzip the RimSort list. In RimSort, choose **File → Open mod list**, pick `Rimtales-0.4.0.xml`, then **Save**.
 4. **Check the settings.** On first start, Colony Pulse offers the pack's recommended mod settings. The Field Guide's *Recommended settings* page explains each one.
