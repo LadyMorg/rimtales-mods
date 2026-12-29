@@ -2,7 +2,7 @@
 
 **Rimtales** is a story-first modpack for **RimWorld 1.7** with every expansion (Royalty, Ideology, Biotech, Anomaly and Odyssey). It's improved vanilla, not a different game. It follows Tynan Sylvester's idea of RimWorld as a story generator. Everything in the pack gives the storyteller more to work with: people who remember you, neighbours with faces, families that act like families, and colonists who speak their minds. None of it takes away the freedom to play your own way, and it stays light so big colonies run smoothly.
 
-This repository holds the downloads for the **13 mods made for Rimtales**, plus the pack's RimSort mod list.
+This repository holds the downloads for the **14 mods made for Rimtales**, plus the pack's RimSort mod list.
 
 ## 📖 The Rimtales Field Guide
 
@@ -14,7 +14,7 @@ The guide is the pack's full reference. Look things up mid-game by game system: 
 
 | What | Link |
 |---|---|
-| All 13 of our mods in one zip | [Rimtales-our-mods.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/mods/Rimtales-our-mods.zip) |
+| All 14 of our mods in one zip | [Rimtales-our-mods.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/mods/Rimtales-our-mods.zip) |
 | One zip per mod | [mods folder](mods) |
 | RimSort mod list (whole pack, in load order) | [Rimtales-0.5.0-RimSort.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/rimsort/Rimtales-0.5.0-RimSort.zip) |
 | Every Workshop mod (Steam collection) | [Rimtales on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3857816686): press **Subscribe to all** |
@@ -26,7 +26,7 @@ The guide is the pack's full reference. Look things up mid-game by game system: 
 3. **Load the list.** Install [RimSort](https://github.com/RimSort/RimSort/releases/latest), then unzip the RimSort list. In RimSort, choose **File → Open mod list**, pick `Rimtales-0.5.0.xml`, then **Save**.
 4. **Check the settings.** On first start, Colony Pulse offers the pack's recommended mod settings. The Field Guide's *Recommended settings* page explains each one.
 
-All of our mods need [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077). Each one also works on its own, outside the pack.
+All of our mods need [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077). Each one also works on its own, outside the pack (Grapevine also needs [Whispers: Secrets & Gossip](https://steamcommunity.com/sharedfiles/filedetails/?id=3854130317)).
 
 ## 🧩 Our mods
 
@@ -40,6 +40,7 @@ All of our mods need [Harmony](https://steamcommunity.com/sharedfiles/filedetail
 | Familiar Faces | People you meet are remembered and can come back as rivals, villains or old friends. |
 | Kinship | Family acts like family: they step in, get jealous, worry, sit at bedsides, come to congratulate, and can adopt. People remember who healed or saved them, by hand, by surgery or with a psycast, and come to say thank you. |
 | Devotion | Believers act on their faith: vigils, thanks at the altar, shrine keeping, faith tested by loss, debates, and funerals and speeches nobody had to order. |
+| Grapevine | Gives Whispers: Secrets & Gossip far more true stories to pass on, and has people act on what they hear: confront, check on someone, praise, warn. Needs that mod and Ideology. |
 | Neighbours | Where you settle decides who you meet: near factions come more often, travellers use your road, every base has a commander, and factions have temperaments. |
 | Rimtales Names | Names you can get attached to, for people, factions, towns, world map places, faiths and gods. |
 | Hearth | Guests and traders with a place in your colony: guest area, guest beds, overnight camps, and a shelf you can open as a stall. |
@@ -66,6 +67,7 @@ Ideas only. Nothing from these mods is inside ours, apart from the art exception
 | Familiar Faces | Eternal Pawns by helldan; Back For Vengeance by ferny; I will be back by HaiLuan |
 | Kinship | Family Is Everything by Crycore; Family Ties by dickus |
 | Devotion | Divine Ascension by mael; What the Gods doing? by moetroelynx |
+| Grapevine | Whispers: Secrets & Gossip by nazglobal (it builds on that mod and includes none of it) |
 | Neighbours | Location Matters and Whereabouts by Black Phoenix; Silk Road (Continued) by Zaljerem; Simple Leadership by pb3n and Taranchuk; Hegemony by jaeger972; Vanilla Trading Expanded by Oskar Potocki and Taranchuk |
 | Rimtales Names | More Descriptive Words and Names by hol; [RF] Tribal Pawn Names |
 | Hearth | Hospitality by Orion; Hotels and Recreation by RobTheRobotGuard; RimMarket by forti |
