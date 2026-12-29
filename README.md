@@ -36,7 +36,7 @@ All of our mods need [Harmony](https://steamcommunity.com/sharedfiles/filedetail
 | Save Steward | Quiet upkeep for long saves: clears unused clutter and repairs data from removed mods. |
 | Story Chronicle | Writes your colony's story to text files. |
 | Shift Steward | Replaces the Schedule tab with crews and presets. |
-| Life's Work | Levels to 40, six passions, skill paths and traits from life. |
+| Life's Work | Levels to 40, six passions, skill paths, traits from life, and callings for the strongest psycasters. |
 | Familiar Faces | People you meet are remembered and can come back as rivals, villains or old friends. |
 | Kinship | Family acts like family: they step in, get jealous, worry, sit at bedsides, come to congratulate, and can adopt. People remember who healed or saved them, by hand, by surgery or with a psycast, and come to say thank you. |
 | Devotion | Believers act on their faith: vigils, thanks at the altar, shrine keeping, faith tested by loss, debates, and funerals and speeches nobody had to order. |
