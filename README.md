@@ -17,6 +17,7 @@ The guide is the pack's full reference. Look things up mid-game by game system: 
 | All 14 of our mods in one zip | [Rimtales-our-mods.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/mods/Rimtales-our-mods.zip) |
 | One zip per mod | [mods folder](mods) |
 | RimSort mod list (whole pack, in load order) | [Rimtales-0.6.0-RimSort.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/rimsort/Rimtales-0.6.0-RimSort.zip) |
+| RimSort rules file (keeps the order when you press Sort) | [Rimtales-RimSort-rules.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/rimsort/Rimtales-RimSort-rules.zip) |
 | Every Workshop mod (Steam collection) | [Rimtales on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3857816686): press **Subscribe to all** |
 
 ## 🛠️ Install
@@ -24,7 +25,8 @@ The guide is the pack's full reference. Look things up mid-game by game system: 
 1. **Get the Workshop mods.** Open the [Rimtales Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3857816686) and press **Subscribe to all**.
 2. **Get our mods.** Download `Rimtales-our-mods.zip` and unzip it into `RimWorld/Mods`. Each mod gets its own folder.
 3. **Load the list.** Install [RimSort](https://github.com/RimSort/RimSort/releases/latest), then unzip the RimSort list. In RimSort, choose **File → Open mod list**, pick `Rimtales-0.6.0.xml`, then **Save**.
-4. **Check the settings.** On first start, Colony Pulse offers the pack's recommended mod settings. The Field Guide's *Recommended settings* page explains each one.
+4. **Add the rules file, if you use RimSort's Sort button.** Without it, Sort lets the wrong texture mod win for more than 1,000 pictures. In RimSort, open **File → Open... → RimSort → Config Directory** and its `dbs` folder. Close RimSort, put `userRules.json` there, then start RimSort again. If you made rules of your own, don't replace your file: add ours in **Edit → Rule Editor**.
+5. **Check the settings.** On first start, Colony Pulse offers the pack's recommended mod settings. The Field Guide's *Recommended settings* page explains each one.
 
 All of our mods need [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077). Each one also works on its own, outside the pack (Grapevine also needs [Whispers: Secrets & Gossip](https://steamcommunity.com/sharedfiles/filedetails/?id=3854130317)).
 
