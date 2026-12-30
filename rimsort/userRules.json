@@ -1,0 +1,417 @@
+{
+  "timestamp": 1798667918,
+  "rules": {
+    "neronix17.retexture.vanillabeards": {
+      "loadAfter": {
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 80 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "neronix17.retexture.vanillahair": {
+      "loadAfter": {
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 64 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "oracle.erin.tattoos": {
+      "loadAfter": {
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 78 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "oskarpotocki.vfe.insectoid2": {
+      "loadAfter": {
+        "roidgy.altanimals": {
+          "name": [
+            "Roidgy's Alt Animals"
+          ],
+          "comment": [
+            "Rimtales: 9 shared pictures, this mod should win."
+          ]
+        },
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 9 shared pictures, this mod should win."
+          ]
+        },
+        "com.abobashark.zoologymod": {
+          "name": [
+            "Zoology: Realistic Animal Overhaul"
+          ],
+          "comment": [
+            "Rimtales: Both edit the Spelopede; Insectoids 2 goes last."
+          ]
+        }
+      }
+    },
+    "oskarpotocki.vfe.tribals": {
+      "loadAfter": {
+        "vanillaexpanded.vtexvariations": {
+          "name": [
+            "Vanilla Textures Expanded - Variations"
+          ],
+          "comment": [
+            "Rimtales: Both edit the same benches or furniture; Variations goes first."
+          ]
+        }
+      }
+    },
+    "rebuild.cotr.doorsandcorners": {
+      "loadAfter": {
+        "oskarpotocki.vanillafactionsexpanded.settlersmodule": {
+          "name": [
+            "Vanilla Factions Expanded - Settlers"
+          ],
+          "comment": [
+            "Rimtales: 2 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "roidgy.altanimals": {
+      "loadAfter": {
+        "gerrymon.uvt": {
+          "name": [
+            "Gerrymon's Upscaled Vanilla Textures"
+          ],
+          "comment": [
+            "Rimtales: 95 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "rustys.foliage.hairs": {
+      "loadAfter": {
+        "rustys.custom.hairs": {
+          "name": [
+            "Rusty's Hair"
+          ],
+          "comment": [
+            "Rimtales: 2 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "sarg.alphamemes": {
+      "loadAfter": {
+        "vanillaexpanded.gravship": {
+          "name": [
+            "Vanilla Gravship Expanded - Chapter 1"
+          ],
+          "comment": [
+            "Rimtales: Both edit two of the same buildings; Gravship goes first."
+          ]
+        }
+      }
+    },
+    "tw.tangs.retexture.apparel": {
+      "loadAfter": {
+        "gerrymon.uvt": {
+          "name": [
+            "Gerrymon's Upscaled Vanilla Textures"
+          ],
+          "comment": [
+            "Rimtales: 175 shared pictures, this mod should win."
+          ]
+        },
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 93 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "tw.tangs.retexture.foods": {
+      "loadAfter": {
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 20 shared pictures, this mod should win."
+          ]
+        },
+        "gerrymon.uvt": {
+          "name": [
+            "Gerrymon's Upscaled Vanilla Textures"
+          ],
+          "comment": [
+            "Rimtales: 16 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "tw.tangs.retexture.manufactured": {
+      "loadAfter": {
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 93 shared pictures, this mod should win."
+          ]
+        },
+        "gerrymon.uvt": {
+          "name": [
+            "Gerrymon's Upscaled Vanilla Textures"
+          ],
+          "comment": [
+            "Rimtales: 16 shared pictures, this mod should win."
+          ]
+        },
+        "tw.tangs.retexture.resource": {
+          "name": [
+            "[TW1.7]堂丸贴图重置~原材料 TangW's~Retexture~Resource"
+          ],
+          "comment": [
+            "Rimtales: 7 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "tw.tangs.retexture.plants": {
+      "loadAfter": {
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 101 shared pictures, this mod should win."
+          ]
+        },
+        "gerrymon.uvt": {
+          "name": [
+            "Gerrymon's Upscaled Vanilla Textures"
+          ],
+          "comment": [
+            "Rimtales: 16 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "tw.tangs.retexture.resource": {
+      "loadAfter": {
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 30 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "tw.tangs.retexture.snowman": {
+      "loadAfter": {
+        "tw.tangs.retexture.structure": {
+          "name": [
+            "[TW1.7]堂丸贴图重置~建筑 TangW's~Retexture~Building"
+          ],
+          "comment": [
+            "Rimtales: 4 shared pictures, this mod should win."
+          ]
+        },
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 4 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "tw.tangs.retexture.structure": {
+      "loadAfter": {
+        "gerrymon.uvt": {
+          "name": [
+            "Gerrymon's Upscaled Vanilla Textures"
+          ],
+          "comment": [
+            "Rimtales: 99 shared pictures, this mod should win."
+          ]
+        },
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 44 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "tw.tangs.retexture.ui": {
+      "loadAfter": {
+        "gerrymon.uvt": {
+          "name": [
+            "Gerrymon's Upscaled Vanilla Textures"
+          ],
+          "comment": [
+            "Rimtales: 17 shared pictures, this mod should win."
+          ]
+        },
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 16 shared pictures, this mod should win."
+          ]
+        },
+        "van.datools": {
+          "name": [
+            "Dark Ages : Medieval Tools"
+          ],
+          "comment": [
+            "Rimtales: 1 shared icon; keep the TangW one."
+          ]
+        }
+      }
+    },
+    "tw.tangs.retexture.weapons": {
+      "loadAfter": {
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 61 shared pictures, this mod should win."
+          ]
+        },
+        "gerrymon.uvt": {
+          "name": [
+            "Gerrymon's Upscaled Vanilla Textures"
+          ],
+          "comment": [
+            "Rimtales: 22 shared pictures, this mod should win."
+          ]
+        }
+      }
+    },
+    "ucp.tabletopdecorations": {
+      "loadAfter": {
+        "vanillaexpanded.vtexvariations": {
+          "name": [
+            "Vanilla Textures Expanded - Variations"
+          ],
+          "comment": [
+            "Rimtales: Both edit the same benches or furniture; Variations goes first."
+          ]
+        }
+      }
+    },
+    "van.datools": {
+      "loadAfter": {
+        "vanillaexpanded.vtexvariations": {
+          "name": [
+            "Vanilla Textures Expanded - Variations"
+          ],
+          "comment": [
+            "Rimtales: Both edit the same benches or furniture; Variations goes first."
+          ]
+        }
+      }
+    },
+    "vanillaexpanded.gravship": {
+      "loadAfter": {
+        "vanillaexpanded.vtexvariations": {
+          "name": [
+            "Vanilla Textures Expanded - Variations"
+          ],
+          "comment": [
+            "Rimtales: Both edit the same benches or furniture; Variations goes first."
+          ]
+        }
+      }
+    },
+    "vanillaexpanded.vfespacer": {
+      "loadAfter": {
+        "vanillaexpanded.vtexvariations": {
+          "name": [
+            "Vanilla Textures Expanded - Variations"
+          ],
+          "comment": [
+            "Rimtales: Both edit the same benches or furniture; Variations goes first."
+          ]
+        }
+      }
+    },
+    "vanillaexpanded.vmemese": {
+      "loadAfter": {
+        "vanillaexpanded.vtexvariations": {
+          "name": [
+            "Vanilla Textures Expanded - Variations"
+          ],
+          "comment": [
+            "Rimtales: Both edit 54 pieces of furniture; Variations goes first."
+          ]
+        },
+        "vanillaexpanded.vfespacer": {
+          "name": [
+            "Vanilla Furniture Expanded - Spacer Module"
+          ],
+          "comment": [
+            "Rimtales: Both edit the same television; Spacer goes first."
+          ]
+        }
+      }
+    },
+    "vanillaexpanded.vtexvariations": {
+      "loadAfter": {
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: Variations builds on Vanilla Textures Expanded."
+          ]
+        }
+      }
+    },
+    "zaire82.hdheadattatchmentsforfacialanimation": {
+      "loadAfter": {
+        "vanillaexpanded.vtexe": {
+          "name": [
+            "Vanilla Textures Expanded"
+          ],
+          "comment": [
+            "Rimtales: 32 shared pictures, this mod should win."
+          ]
+        },
+        "mosi.moreminihorns": {
+          "name": [
+            "More Mini-Horns"
+          ],
+          "comment": [
+            "Rimtales: HD Head Attachments should win for the horns both draw."
+          ]
+        }
+      }
+    }
+  }
+}
