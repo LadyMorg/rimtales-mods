@@ -1,0 +1,16 @@
+{
+  "version": "1.7.5041 rev1065",
+  "activeMods": [
+    "tefnut.gravship.water.systems",
+    "vanillaexpanded.vfespacer",
+    "vanillaexpanded.gravship",
+    "vanillaexpanded.gravship2"
+  ],
+  "knownExpansions": [
+    "ludeon.rimworld.royalty",
+    "ludeon.rimworld.ideology",
+    "ludeon.rimworld.biotech",
+    "ludeon.rimworld.anomaly",
+    "ludeon.rimworld.odyssey"
+  ]
+}
