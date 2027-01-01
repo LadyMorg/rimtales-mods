@@ -42,7 +42,7 @@ All of our mods need [Harmony](https://steamcommunity.com/sharedfiles/filedetail
 | Familiar Faces | People you meet are remembered and can come back as rivals, villains or old friends. |
 | Kinship | Family acts like family: they step in, get jealous, worry, sit at bedsides, come to congratulate, and can adopt. People remember who healed or saved them, by hand, by surgery or with a psycast, and come to say thank you. Every year they visit the graves of those they loved. |
 | Devotion | Believers act on their faith: vigils, thanks at the altar, shrine keeping, faith tested by loss, debates, and funerals and speeches nobody had to order. |
-| Crime and Punishment | When a colonist kills, maims or burns things down in a mental break, hold a hearing: choose the judge, the place and the sentence, from mercy to exile, and live with what people think of it. |
+| Crime and Punishment | When a colonist kills, maims or burns things down in a mental break, hold a hearing: choose the judge, the place and the sentence, from mercy to exile, and live with what people think of it. Brawls, insults, infidelity and forbidden drugs are settled with a word, and apologies can heal a grudge. |
 | Grapevine | Gives Whispers: Secrets & Gossip far more true stories to pass on, and has people act on what they hear: confront, check on someone, praise, warn. Needs that mod and Ideology. |
 | Neighbours | Where you settle decides who you meet: near factions come more often, travellers use your road, every base has a commander, and factions have temperaments, feuds and wars. Burned towns are settled again. |
 | Rimtales Names | Names you can get attached to, for people, factions, towns, world map places, faiths and gods. |
