@@ -2,7 +2,7 @@
 
 **Rimtales** is a story-first modpack for **RimWorld 1.7** with every expansion (Royalty, Ideology, Biotech, Anomaly and Odyssey). It's improved vanilla, not a different game. It follows Tynan Sylvester's idea of RimWorld as a story generator. Everything in the pack gives the storyteller more to work with: people who remember you, neighbours with faces, families that act like families, and colonists who speak their minds. None of it takes away the freedom to play your own way, and it stays light so big colonies run smoothly.
 
-This repository holds the downloads for the **14 mods made for Rimtales**, plus the pack's RimSort mod list.
+This repository holds the downloads for the **15 mods made for Rimtales**, plus the pack's RimSort mod list.
 
 ## 📖 The Rimtales Field Guide
 
@@ -14,9 +14,9 @@ The guide is the pack's full reference. Look things up mid-game by game system: 
 
 | What | Link |
 |---|---|
-| All 14 of our mods in one zip | [Rimtales-our-mods.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/mods/Rimtales-our-mods.zip) |
+| All 15 of our mods in one zip | [Rimtales-our-mods.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/mods/Rimtales-our-mods.zip) |
 | One zip per mod | [mods folder](mods) |
-| RimSort mod lists (whole pack, base list and add-ons) | [Rimtales-0.7.0-RimSort.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/rimsort/Rimtales-0.7.0-RimSort.zip) |
+| RimSort mod lists (whole pack, base list and add-ons) | [Rimtales-0.8.0-RimSort.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/rimsort/Rimtales-0.8.0-RimSort.zip) |
 | RimSort rules file (keeps the order when you press Sort) | [Rimtales-RimSort-rules.zip](https://github.com/LadyMorg/rimtales-mods/raw/main/rimsort/Rimtales-RimSort-rules.zip) |
 | Every Workshop mod (Steam collection) | [Rimtales on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3857816686): press **Subscribe to all** |
 
@@ -24,7 +24,7 @@ The guide is the pack's full reference. Look things up mid-game by game system: 
 
 1. **Get the Workshop mods.** Open the [Rimtales Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3857816686) and press **Subscribe to all**.
 2. **Get our mods.** Download `Rimtales-our-mods.zip` and unzip it into `RimWorld/Mods`. Each mod gets its own folder.
-3. **Load the list.** Install [RimSort](https://github.com/RimSort/RimSort/releases/latest), then unzip the RimSort list. In RimSort, choose **File → Open mod list**, pick `Rimtales-0.7.0.xml`, then **Save**. For a new game with a lighter start, pick `Rimtales-0.7.0-Base.xml` instead, then add the add-ons you want with **File → Append mod list** and press **Sort** (step 4 first).
+3. **Load the list.** Install [RimSort](https://github.com/RimSort/RimSort/releases/latest), then unzip the RimSort list. In RimSort, choose **File → Open mod list**, pick `Rimtales-0.8.0.xml`, then **Save**. For a new game with a lighter start, pick `Rimtales-0.8.0-Base.xml` instead, then add the add-ons you want with **File → Append mod list** and press **Sort** (step 4 first).
 4. **Add the rules file, if you use RimSort's Sort button.** Without it, Sort lets the wrong texture mod win for more than 1,000 pictures. In RimSort, open **File → Open... → RimSort → Config Directory** and its `dbs` folder. Close RimSort, put `userRules.json` there, then start RimSort again. If you made rules of your own, don't replace your file: add ours in **Edit → Rule Editor**.
 5. **Check the settings.** On first start, Colony Pulse offers the pack's recommended mod settings. The Field Guide's *Recommended settings* page explains each one.
 
@@ -42,6 +42,7 @@ All of our mods need [Harmony](https://steamcommunity.com/sharedfiles/filedetail
 | Familiar Faces | People you meet are remembered and can come back as rivals, villains or old friends. |
 | Kinship | Family acts like family: they step in, get jealous, worry, sit at bedsides, come to congratulate, and can adopt. People remember who healed or saved them, by hand, by surgery or with a psycast, and come to say thank you. Every year they visit the graves of those they loved. |
 | Devotion | Believers act on their faith: vigils, thanks at the altar, shrine keeping, faith tested by loss, debates, and funerals and speeches nobody had to order. |
+| Crime and Punishment | When a colonist kills, maims or burns things down in a mental break, hold a hearing: choose the judge, the place and the sentence, from mercy to exile, and live with what people think of it. |
 | Grapevine | Gives Whispers: Secrets & Gossip far more true stories to pass on, and has people act on what they hear: confront, check on someone, praise, warn. Needs that mod and Ideology. |
 | Neighbours | Where you settle decides who you meet: near factions come more often, travellers use your road, every base has a commander, and factions have temperaments, feuds and wars. Burned towns are settled again. |
 | Rimtales Names | Names you can get attached to, for people, factions, towns, world map places, faiths and gods. |
@@ -69,6 +70,7 @@ Ideas only. Nothing from these mods is inside ours, apart from the art exception
 | Familiar Faces | Eternal Pawns by helldan; Back For Vengeance by ferny; I will be back by HaiLuan |
 | Kinship | Family Is Everything by Crycore; Family Ties by dickus |
 | Devotion | Divine Ascension by mael; What the Gods doing? by moetroelynx |
+| Crime and Punishment | Ideology's trials by Ludeon Studios; Capture Expansion by ferny |
 | Grapevine | Whispers: Secrets & Gossip by nazglobal (it builds on that mod and includes none of it) |
 | Neighbours | Location Matters and Whereabouts by Black Phoenix; Silk Road (Continued) by Zaljerem; Simple Leadership by pb3n and Taranchuk; Hegemony by jaeger972; Vanilla Trading Expanded by Oskar Potocki and Taranchuk |
 | Rimtales Names | More Descriptive Words and Names by hol; [RF] Tribal Pawn Names |
@@ -76,6 +78,6 @@ Ideas only. Nothing from these mods is inside ours, apart from the art exception
 | Colonist Vault | VeteranColonist by Udon; Character Editor by VOID; EdB Prepare Carefully by EdB |
 | Colony Voices | SpeakUp by jptrrs; Interaction Bubbles Expanded by Vengie; BubbleShapes by ENKEL1PÄIVÄ; Interaction Bubbles Performance Patch by SaltGin |
 
-Save Steward, Story Chronicle and Shift Steward are original designs. Icons in Colony Pulse and Colonist Vault come from [Phosphor Icons](https://phosphoricons.com) (MIT licence, shipped with the mods).
+Save Steward, Story Chronicle and Shift Steward are original designs. Icons in Colony Pulse, Colonist Vault, Hearth and Crime and Punishment come from [Phosphor Icons](https://phosphoricons.com) (MIT licence, shipped with the mods).
 
 The pack itself is built on the work of many Workshop authors. Every one of their mods is listed with a link in the Field Guide. RimWorld and its expansions are made by Ludeon Studios.
